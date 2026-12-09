@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS photos (id UUID PRIMARY KEY DEFAULT gen_random_uuid(), user_id UUID, url TEXT NOT NULL, name TEXT, category TEXT, is_favorite BOOLEAN DEFAULT false, created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW());
